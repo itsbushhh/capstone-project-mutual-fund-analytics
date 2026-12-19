@@ -1,0 +1,39 @@
+DATA QUALITY SUMMARY
+Bluestock Fintech - Mutual Fund Analytics
+
+1. DATASET OVERVIEW
+Total datasets inspected: 10
+Total records: 87,533
+
+2. DATA VALIDATION
+- All 10 CSV datasets were successfully loaded.
+- Column names and data types were inspected.
+- Duplicate records were checked and removed during cleaning.
+- Fully empty rows were removed.
+- Original raw datasets were preserved.
+
+3. MISSING VALUE ANALYSIS
+- Nine datasets contain no missing values.
+- Monthly SIP Inflows contains 12 missing values in yoy_growth_pct.
+- These missing values belong to January-December 2022 because previous-year comparison data is unavailable.
+- Missing values were retained instead of being replaced with zero.
+
+4. NAV DATA VALIDATION
+- Total NAV records: 46,000
+- Unique AMFI codes: 40
+- Missing values: 0
+- Duplicate records: 0
+- All 40 Fund Master AMFI codes matched NAV History codes.
+
+5. DATA CLEANING
+- Removed duplicate rows.
+- Removed fully empty rows.
+- Standardized column names.
+- Saved cleaned datasets in data/cleaned.
+- Preserved original files in data/raw.
+
+6. FINAL STATUS
+All 10 datasets were successfully inspected and cleaned.
+The cleaned datasets are ready for analysis and visualization.
+
+END OF SUMMARY
